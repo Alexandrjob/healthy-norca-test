@@ -1,0 +1,6 @@
+@HealthyNorca_HostAddress = http://localhost:5135
+
+GET {{HealthyNorca_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
